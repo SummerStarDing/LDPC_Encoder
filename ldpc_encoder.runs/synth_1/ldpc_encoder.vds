@@ -1,0 +1,350 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Fri Nov 14 14:08:13 2025
+# Process ID: 7540
+# Current directory: D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1
+# Command line: vivado.exe -log ldpc_encoder.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ldpc_encoder.tcl
+# Log file: D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1/ldpc_encoder.vds
+# Journal file: D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source ldpc_encoder.tcl -notrace
+Command: synth_design -top ldpc_encoder -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 3332 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 469.090 ; gain = 95.395
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ldpc_encoder' [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/ldpc_encoder.v:1]
+	Parameter MatSize bound to: 10'b0111111111 
+	Parameter H_Row bound to: 3'b010 
+	Parameter H_Col bound to: 5'b10000 
+INFO: [Synth 8-6157] synthesizing module 'ROM_1' [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1/.Xil/Vivado-7540-ding/realtime/ROM_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ROM_1' (1#1) [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1/.Xil/Vivado-7540-ding/realtime/ROM_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'ROM_2' [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1/.Xil/Vivado-7540-ding/realtime/ROM_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ROM_2' (2#1) [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1/.Xil/Vivado-7540-ding/realtime/ROM_2_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'sraa' [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/sraa.v:1]
+	Parameter MatSize bound to: 10'b0111111111 
+INFO: [Synth 8-6155] done synthesizing module 'sraa' (3#1) [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/sraa.v:1]
+INFO: [Synth 8-6157] synthesizing module 'control_encoder' [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/control_encoder.v:1]
+	Parameter MatSize bound to: 10'b0111111111 
+	Parameter G_Row bound to: 5'b01110 
+INFO: [Synth 8-6155] done synthesizing module 'control_encoder' (4#1) [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/control_encoder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'output_encoder' [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/output_encoder.v:1]
+	Parameter MatSize bound to: 10'b0111111111 
+	Parameter H_Row bound to: 3'b010 
+INFO: [Synth 8-6155] done synthesizing module 'output_encoder' (5#1) [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/output_encoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ldpc_encoder' (6#1) [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/ldpc_encoder.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 525.699 ; gain = 152.004
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 525.699 ; gain = 152.004
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:03 . Memory (MB): peak = 525.699 ; gain = 152.004
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1/ROM_1_in_context.xdc] for cell 'ROM_1_inst'
+Finished Parsing XDC File [d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1/ROM_1_in_context.xdc] for cell 'ROM_1_inst'
+Parsing XDC File [d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2/ROM_2_in_context.xdc] for cell 'ROM_2_inst'
+Finished Parsing XDC File [d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2/ROM_2_in_context.xdc] for cell 'ROM_2_inst'
+Parsing XDC File [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/constrs_1/new/ldpc_encoder_xdc.xdc]
+Finished Parsing XDC File [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/constrs_1/new/ldpc_encoder_xdc.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/constrs_1/new/ldpc_encoder_xdc.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ldpc_encoder_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/ldpc_encoder_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 903.215 ; gain = 0.000
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 903.215 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 903.215 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 903.215 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'ROM_1_inst' at clock pin 'clka' is different from the actual clock period '5.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'ROM_2_inst' at clock pin 'clka' is different from the actual clock period '5.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 903.215 ; gain = 529.520
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 903.215 ; gain = 529.520
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for ROM_1_inst. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for ROM_2_inst. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 903.215 ; gain = 529.520
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "change_G" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "cnt_G_Row" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:10 . Memory (MB): peak = 903.215 ; gain = 529.520
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input    511 Bit         XORs := 2     
++---Registers : 
+	             1022 Bit    Registers := 1     
+	              511 Bit    Registers := 4     
+	               10 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   2 Input   1022 Bit        Muxes := 1     
+	   2 Input    511 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module sraa 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input    511 Bit         XORs := 1     
++---Registers : 
+	              511 Bit    Registers := 2     
++---Muxes : 
+	   2 Input    511 Bit        Muxes := 1     
+Module control_encoder 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   2 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 3     
+Module output_encoder 
+Detailed RTL Component Info : 
++---Registers : 
+	             1022 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input   1022 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "control_encoder_inst/change_G" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "control_encoder_inst/cnt_G_Row" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 903.215 ; gain = 529.520
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:16 . Memory (MB): peak = 903.215 ; gain = 529.520
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:17 . Memory (MB): peak = 918.457 ; gain = 544.762
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:06 ; elapsed = 00:00:17 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:07 ; elapsed = 00:00:18 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:07 ; elapsed = 00:00:18 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:07 ; elapsed = 00:00:18 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:07 ; elapsed = 00:00:18 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:19 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:07 ; elapsed = 00:00:19 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |ROM_1         |         1|
+|2     |ROM_2         |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |ROM_1 |     1|
+|2     |ROM_2 |     1|
+|3     |BUFG  |     1|
+|4     |LUT1  |     2|
+|5     |LUT2  |  1033|
+|6     |LUT3  |  2037|
+|7     |LUT4  |     5|
+|8     |LUT5  |    15|
+|9     |LUT6  |     9|
+|10    |FDCE  |  3104|
+|11    |IBUF  |     4|
+|12    |OBUF  |     9|
++------+------+------+
+
+Report Instance Areas: 
++------+-----------------------+----------------+------+
+|      |Instance               |Module          |Cells |
++------+-----------------------+----------------+------+
+|1     |top                    |                |  7243|
+|2     |  control_encoder_inst |control_encoder |  1084|
+|3     |  output_encoder_inst  |output_encoder  |  2055|
+|4     |  sraa_inst_1          |sraa            |  1533|
+|5     |  sraa_inst_2          |sraa_0          |  1533|
++------+-----------------------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:07 ; elapsed = 00:00:19 . Memory (MB): peak = 926.445 ; gain = 552.750
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:04 ; elapsed = 00:00:14 . Memory (MB): peak = 926.445 ; gain = 175.234
+Synthesis Optimization Complete : Time (s): cpu = 00:00:07 ; elapsed = 00:00:19 . Memory (MB): peak = 926.445 ; gain = 552.750
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 929.242 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+26 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:22 . Memory (MB): peak = 929.242 ; gain = 567.027
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 929.242 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.runs/synth_1/ldpc_encoder.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file ldpc_encoder_utilization_synth.rpt -pb ldpc_encoder_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 14 14:08:40 2025...

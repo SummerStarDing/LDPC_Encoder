@@ -1,0 +1,128 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Nov 12 14:40:19 2025
+# Process ID: 14648
+# Current directory: D:/Workspace/SCMI/PCM/LDPC/Encoder
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2176 D:\Workspace\SCMI\PCM\LDPC\Encoder\ldpc_encoder.xpr
+# Log file: D:/Workspace/SCMI/PCM/LDPC/Encoder/vivado.log
+# Journal file: D:/Workspace/SCMI/PCM/LDPC/Encoder\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.xpr
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name ROM_1 -dir d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip
+set_property -dict [list CONFIG.Component_Name {ROM_1} CONFIG.Memory_Type {Single_Port_ROM} CONFIG.Write_Width_A {512} CONFIG.Write_Depth_A {16} CONFIG.Read_Width_A {512} CONFIG.Enable_A {Always_Enabled} CONFIG.Write_Width_B {512} CONFIG.Read_Width_B {512} CONFIG.Register_PortA_Output_of_Memory_Primitives {true} CONFIG.Load_Init_File {true} CONFIG.Coe_File {D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/p1_ram.coe} CONFIG.Port_A_Write_Rate {0}] [get_ips ROM_1]
+generate_target {instantiation_template} [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1.xci]
+update_compile_order -fileset sources_1
+generate_target all [get_files  d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1.xci]
+catch { config_ip_cache -export [get_ips -all ROM_1] }
+export_ip_user_files -of_objects [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1.xci]
+launch_runs -jobs 6 ROM_1_synth_1
+export_simulation -of_objects [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/ROM_1.xci] -directory D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files/sim_scripts -ip_user_files_dir D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files -ipstatic_source_dir D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/modelsim} {questa=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/questa} {riviera=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/riviera} {activehdl=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+export_ip_user_files -of_objects  [get_files D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_256_32_p1/ROM_256_32_p1.xci] -no_script -reset -force -quiet
+remove_files  -fileset ROM_256_32_p1 D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_256_32_p1/ROM_256_32_p1.xci
+file delete -force D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_256_32_p1
+export_ip_user_files -of_objects  [get_files D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_256_32_p2/ROM_256_32_p2.xci] -no_script -reset -force -quiet
+remove_files  -fileset ROM_256_32_p2 D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_256_32_p2/ROM_256_32_p2.xci
+file delete -force D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_256_32_p2
+create_ip -name blk_mem_gen -vendor xilinx.com -library ip -version 8.4 -module_name ROM_2 -dir d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip
+set_property -dict [list CONFIG.Component_Name {ROM_2} CONFIG.Memory_Type {Single_Port_ROM} CONFIG.Write_Width_A {512} CONFIG.Read_Width_A {512} CONFIG.Write_Width_B {512} CONFIG.Read_Width_B {512} CONFIG.Load_Init_File {true} CONFIG.Coe_File {D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/p2_ram.coe} CONFIG.Port_A_Write_Rate {0}] [get_ips ROM_2]
+generate_target {instantiation_template} [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci]
+generate_target all [get_files  d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci]
+catch { config_ip_cache -export [get_ips -all ROM_2] }
+export_ip_user_files -of_objects [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci]
+launch_runs -jobs 6 ROM_2_synth_1
+export_simulation -of_objects [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci] -directory D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files/sim_scripts -ip_user_files_dir D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files -ipstatic_source_dir D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/modelsim} {questa=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/questa} {riviera=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/riviera} {activehdl=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 6
+wait_on_run impl_1
+launch_simulation
+source ldpc_encoder_tb.tcl
+close_sim
+launch_simulation
+source ldpc_encoder_tb.tcl
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/cnt_MatSize}} 
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/cnt_G_Row}} 
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/q1}} 
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/q2}} 
+relaunch_sim
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/sraa_inst_1/flag}} 
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/sraa_inst_1/g_r}} 
+current_wave_config {Untitled 2}
+add_wave {{/ldpc_encoder_tb/i1/sraa_inst_1/g}} 
+relaunch_sim
+close_sim
+launch_simulation
+source ldpc_encoder_tb.tcl
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/cnt_MatSize}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/cnt_G_Row}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/q1}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/g1}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/p1}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/sraa_inst_1/g_r}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/sraa_inst_1/flag}} 
+relaunch_sim
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/in}} 
+current_wave_config {Untitled 3}
+add_wave {{/ldpc_encoder_tb/i1/sraa_inst_1/a}} 
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+close_sim
+set_property -dict [list CONFIG.Enable_A {Always_Enabled}] [get_ips ROM_2]
+generate_target all [get_files  d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci]
+catch { config_ip_cache -export [get_ips -all ROM_2] }
+export_ip_user_files -of_objects [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci] -no_script -sync -force -quiet
+reset_run ROM_2_synth_1
+launch_runs -jobs 6 ROM_2_synth_1
+export_simulation -of_objects [get_files d:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/ROM_2.xci] -directory D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files/sim_scripts -ip_user_files_dir D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files -ipstatic_source_dir D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.ip_user_files/ipstatic -lib_map_path [list {modelsim=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/modelsim} {questa=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/questa} {riviera=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/riviera} {activehdl=D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.cache/compile_simlib/activehdl}] -use_ip_compiled_libs -force -quiet
+launch_simulation
+source ldpc_encoder_tb.tcl
+current_wave_config {Untitled 4}
+add_wave {{/ldpc_encoder_tb/i1/p1}} 
+current_wave_config {Untitled 4}
+add_wave {{/ldpc_encoder_tb/i1/p2}} 
+relaunch_sim
+close_sim
+add_files -norecurse D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/control_encoder.v
+update_compile_order -fileset sources_1
+launch_simulation
+launch_simulation
+launch_simulation
+launch_simulation
+source ldpc_encoder_tb.tcl
+current_wave_config {Untitled 5}
+add_wave {{/ldpc_encoder_tb/i1/p1}} 
+current_wave_config {Untitled 5}
+add_wave {{/ldpc_encoder_tb/i1/p2}} 
+close_sim

@@ -1,0 +1,12 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.sim/sim_1/behav/xsim/glbl.v,1762929459,verilog,,,,glbl,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sim_1/new/ldpc_encoder_tb.v,1763048605,verilog,,,,ldpc_encoder_tb,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/sim/ROM_1.v,1762938613,verilog,,D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/control_encoder.v,,ROM_1,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_2/sim/ROM_2.v,1763017733,verilog,,D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/ip/ROM_1/sim/ROM_1.v,,ROM_2,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/control_encoder.v,1763046582,verilog,,D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/ldpc_encoder.v,,control_encoder,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/ldpc_encoder.v,1763046970,verilog,,D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/output_encoder.v,,ldpc_encoder,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/output_encoder.v,1763028585,verilog,,D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/sraa.v,,output_encoder,,,,,,,,
+D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sources_1/new/sraa.v,1763028599,verilog,,D:/Workspace/SCMI/PCM/LDPC/Encoder/ldpc_encoder.srcs/sim_1/new/ldpc_encoder_tb.v,,sraa,,,,,,,,
